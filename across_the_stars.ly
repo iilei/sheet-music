@@ -52,7 +52,7 @@
     \set Score.barNumberVisibility = #(every-nth-bar-number-visible 14)
     \break
 
-    d4. c8 b([ a]) |  \tuplet 3/2 { a8( b c } c4) a | d4. c8 b[( a)] |  gis\<[ b] e4 \upbow e,\! \upbow |
+    d4. c8 b([ a]) |  \tuplet 3/2 { a8( b c }) c4 a | d4. c8 b[( a)] |  gis\<[ b] e4 \upbow e,\! \upbow |
     \break
 
 
@@ -63,12 +63,12 @@
     R1*3/4*3 r4 r4 a4-2\mf \upbow \bar "||" f'2-3 d4-1 | \tuplet 3/2 { g8-4( f-3 e-2 ) } f4-3 d-1 | \tuplet 3/2 { f8-3( e-2 d-1)  } e4-2 c-4
     \break
 
-    d2 c4 | a2 a4 | f'2 d4 | \tuplet 3/2 { d8([ e f] } g4) e | a g2 | a d,4\upbow \bar "||"
+    d2 c4 | a2 a4 | f'2 d4 | \tuplet 3/2 { d8([ e f] } g4) e | a-1 g2 | a d,4\upbow \bar "||"
     \break
 
     \set Score.barNumberVisibility = #(every-nth-bar-number-visible 35)
 
-    g4. f8 e([ d]) | \tuplet 3/2 { d( e f) } f4 d | g4. f8 e([ d]) | cis[ e] a4 a,\upbow
+    g4. f8 e([ d]) | \tuplet 3/2 { d( e f) } f4 d | g4. f8 e([ d]) | cis[ e] a4 \upbow a,\upbow
 
     \break
     \pageTurn
@@ -80,12 +80,9 @@
     \mark \markup { \small \bold Appassionato }
     bes'2-2 \f g4-4  \tuplet 3/2 { c8-3( bes-2 a-1)}
 
-    \shape #'(
-               (0.6 . -0.2) (-0.2 . -1.5)
-               (-0.8 . -1.8) (-1.2  . -1.2)
-               ) Slur
 
-    bes4-2 ( g-2 )
+
+    bes4-2 \glissando g-2
 
     | \tuplet 3/2 { bes8-4( a-3 g-2)} a4-3 f-1 | g2-2 f4-1
 
@@ -95,11 +92,11 @@
                          (-0.1 . -1.5) (-.5 . .1)) Slur
 
     d2-3(
-    d4-1)  |
+    d4-1) \upbow |
 
-    e2-2 g4-4
+    bes'2-2 g4-4
 
-    | \tuplet 3/2 { g8-4( a-1 bes-2)} c4-3  a-1 | d-4 c2-3 | d-4 \> d,4-3 \upbow \! |
+    | \tuplet 3/2 { g8-4( a-1 bes-2} c4-3)  a-1 | d-4 c2-3 | d-4 \> \glissando d,4-3 \upbow \! |
 
 
 
@@ -115,7 +112,7 @@
         \markup { \super "*" \italic \tiny "The cue notes represent a more challenging performance alternative." }-"*"
       }
     >>
-    | \stemNeutral gis'( b,) g' r8 ees'8 |
+    | \stemNeutral gis'( b,) g' r8 ees'8 \upbow |
     \break
 
     g4( fis) fis( a, ) | fis'( f) e( <<
@@ -125,7 +122,7 @@
         \stemDown f,
       }
     >> | \stemNeutral
-    e'( ees) ees( ees,) | ees4. _\markup { \smaller \italic"poco rit." } d8 d2
+    e'( ees) ees( ees,) | ees4. _\markup { \smaller \italic"poco rit." } d8 \upbow d2 \downbow
     \bar "||"
     \key g \minor
     \break
@@ -134,8 +131,8 @@
     R1*3 |
     \override Score.BarNumber.break-visibility = ##(#f #t #f)
     \set Score.barNumberVisibility = #(every-nth-bar-number-visible 64)
-    r2 r4 d4\upbow \mp \bar "||"
-    \time 3/4 bes'2 g4 | \tuplet 3/2 { c8( bes a) } bes4 g |
+    r2 r4 d4\upbow-2 \mp \bar "||"
+    \time 3/4 bes'2-3 g4-1 | \tuplet 3/2 { c8( bes a) } bes4 g |
 
     \break
     \tuplet 3/2 { bes8( a g) } a4 f | g2 f4 | d2 d4 | bes'2 g4 |
@@ -146,10 +143,13 @@
     \shape #'((-4 . 3) (-3  . 3)
                        (-2 . 4) (-3 . 4)) Slur
 
-    fis4-2( d'2-3) | g,2.-3 | r4 r4 d4 \upbow
+    fis4-2( d'2-3) | g,2.-3 | r4 r4 
+    \shape #'((-4 . 3.5) (-4  . 5)
+                       (-3 . 8) (-2 . 9))  
+    (d4-2) \upbow
 
     \break
-    bes'2 g4 | \tuplet 3/2 { c8( bes a) } bes4 g |
+    bes'2-3 g4 | \tuplet 3/2 { c8( bes a) } bes4 g |
     \tuplet 3/2 { bes8(_\markup { \smaller \italic"rit. e dim." } a g) } a4 f' |
     \override Hairpin.shorten-pair = #'(0 . -2)
 
