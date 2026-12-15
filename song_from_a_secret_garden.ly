@@ -35,8 +35,8 @@ barB = { g8(a) fis(e) fis2 }
 barC = { fis8(g) e(d) e4.(d8) }
 barD = { b2 \> r8 \! b( \<- \upbow e[fis]) \! }
 barEAwithMf = { e4.-2\mf e8 e(fis-3) \glissando d-3(c)}
-barF = { d2 r8 fis,8\noBeam (g b) }
-barG = { g8(a) fis(e) fis2 }
+barF = { d2 r8 fis,8\noBeam \upbow (g b) }
+barG = { g8(a-1) fis-3(e) fis2 }
 barH = { g4. (fis8) g2 }
 barHwithMp = { g4. \mp (fis8) g2 }
 
@@ -63,13 +63,13 @@ violin = \relative c' {
   \break
   \barEAwithMf
   \barF
-  c4. c8  c(d) b(a)
+  c4. \downbow c8  c(d) b(a)
   b2 r8 fis8-2 \downbow g8-1( [d'-1])
   \break
   e4.-2 e8 e(fis-3) \glissando d-3(cis)
-  d2 e8(e) c!8(b)
+  d2 d8(e) c!8(b)
   c4. c8 c(d) \> b(a)
-  \after 2 ^\markup{\italic rit. }  b2  r8 \! fis \noBeam e'-0(fis)
+  \after 2 ^\markup{\italic rit. }  b2  r8 \! b \noBeam e-0(fis)
   \break
   \once \override Score.MetronomeMark.X-offset = #5
   \tempo "a tempo"
